@@ -1,19 +1,20 @@
 ### Bundle
 
 ### Clay
-Shaped recipe:
+_Shaped recipe:_
 
 ![To craft 1 bundle, place 1 string on top of 1 rabbit hide](https://i.gyazo.com/d246945783312188e46fc46748a1f283.png)
 
 ### Sand and Gravel
 
-Shapeless recipe:
+_Shapeless recipe:_
 
 ![To craft 4 sand, place 8 stone-type blocks with 1 gunpowder shapelessly](https://i.gyazo.com/e2222a959da5d9f63557b0b5c8754447.png)
 
 **Note:** Cobblestone may also be replaced with any of stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
-Shapeless recipe:
+
+_Shapeless recipe:_
 
 ![To craft 8 sand, place 8 gravel with 1 gunpowder shapelessly](https://i.gyazo.com/affa42cf41fda08557be3cb2d14a50c4.png)
 
