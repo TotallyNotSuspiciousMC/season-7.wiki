@@ -29,3 +29,8 @@ _Shapeless recipe:_
 See also: [loot table]() and [world generation]() relating to the Husk.
 
 ### Sponge
+
+_Shaped recipe:_
+![To craft 2 wet sponge, place four wool in each corner, 1 pufferfish in the centre, and 2 nautilus shells to left and right of the pufferfish](https://i.gyazo.com/9bb42e1728f4bcd04246f8476430d412.png)
+
+**Note:** The yellow wool may be replaced with wool of any colour.
