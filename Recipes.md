@@ -1,6 +1,12 @@
 ### Bundle
 
 ### Clay
+_Shapeless recipe:_
+
+![]()
+
+### Bundle
+
 _Shaped recipe:_
 
 ![To craft 1 bundle, place 1 string on top of 1 rabbit hide](https://i.gyazo.com/d246945783312188e46fc46748a1f283.png)
