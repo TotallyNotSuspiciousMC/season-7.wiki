@@ -3,7 +3,7 @@
 ### Clay
 _Shapeless recipe:_
 
-![]()
+![](https://i.gyazo.com/908c7785638da181474fb778b4ab515b.png)
 
 ### Bundle
 
