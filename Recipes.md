@@ -1,17 +1,17 @@
-### Bundle
-
-### Clay
-_Shapeless recipe:_
-
-![To craft 4 blocks of gravel, place a moisturising block with 4 dirt and 4 sand type blocks shapelessly](https://i.gyazo.com/908c7785638da181474fb778b4ab515b.png)
-
-**Note:** The ice may be replaced with a water bucket. The sand may be replaced with red sand. The dirt may be replaced with any of: rooted dirt, grass block, or podzol.
+## Custom Recipes
+The following recipes were created exclusively for TNS.
 
 ### Bundle
 
 _Shaped recipe:_
 
 ![To craft 1 bundle, place 1 string on top of 1 rabbit hide](https://i.gyazo.com/d246945783312188e46fc46748a1f283.png)
+### Clay
+_Shapeless recipe:_
+
+![To craft 4 blocks of gravel, place a moisturising block with 4 dirt and 4 sand type blocks shapelessly](https://i.gyazo.com/908c7785638da181474fb778b4ab515b.png)
+
+**Note:** The ice may be replaced with a water bucket. The sand may be replaced with red sand. The dirt may be replaced with any of: rooted dirt, grass block, or podzol.
 
 ### Sand and Gravel
 
@@ -50,3 +50,28 @@ _Shaped recipe:_
 ![To craft 2 wet sponge, place four wool in each corner, 1 pufferfish in the centre, and 2 nautilus shells to left and right of the pufferfish](https://i.gyazo.com/9bb42e1728f4bcd04246f8476430d412.png)
 
 **Note:** The yellow wool may be replaced with wool of any colour.
+
+## Vanilla Tweaks Recipes
+
+We are also using the following recipes from vanilla tweaks.
+
+### Quality of Life
+* Back to Blocks
+* Double Slabs
+* Rotten Flesh to Leather
+* Universal Dyeing
+* Straight to Shapeless
+
+### More Blocks
+* More Trapdoors
+* More Bark
+* More Stairs
+* More Bricks
+
+### Craftables
+* Craftable Coral Blocks 2x2
+
+### Unpackables
+* Unpackable Wool
+* Unpackable Ice
+* Unpackable Nether Wart
