@@ -22,6 +22,10 @@ See also: [loot table]() and [world generation]() relating to the Husk.
 
 ### Red Sand
 
+_Shapeless recipe:_
+
+![To craft 1 red sand, place 1 sand with 1 iron nugget shapelessly](https://i.gyazo.com/cbde3d5b15d0dcf7f57a7f8b87afa335.png)
+
 See also: [loot table]() and [world generation]() relating to the Husk.
 
 ### Sponge
