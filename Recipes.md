@@ -11,11 +11,11 @@ Shapeless recipe:
 
 ![To craft 4 sand, place 8 stone-type blocks with 1 gunpowder shapelessly]()
 
-Note: Cobblestone may also be replaced with any of stone, granite, andesite, diorite, cobbled deepslate, and blackstone.
+Note: Cobblestone may also be replaced with any of stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
 Shapeless recipe:
 
-![To craft 8 sand, place 8 sand with 1 gunpowder shapelessly]()
+![To craft 8 sand, place 8 gravel with 1 gunpowder shapelessly]()
 
 See also: [loot table]() and [world generation]() relating to the Husk.
 
