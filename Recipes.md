@@ -5,7 +5,7 @@ _Shapeless recipe:_
 
 ![To craft 4 blocks of gravel, place a moisturising block with 4 dirt and 4 sand type blocks](https://i.gyazo.com/908c7785638da181474fb778b4ab515b.png)
 
-**Note:** The ice may be replaced with any of: packed ice, blue ice, a water bucket, a pufferfish bucket, a tropical fish bucket, a cod bucket, a salmon bucket, or an axolotl bucket. The sand may be replaced with red sand. The dirt may be replaced with any of: rooted dirt, grass block, or podzol.
+**Note:** The ice may be replaced with a water bucket. The sand may be replaced with red sand. The dirt may be replaced with any of: rooted dirt, grass block, or podzol.
 
 ### Bundle
 
