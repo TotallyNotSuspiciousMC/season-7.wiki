@@ -28,6 +28,13 @@ _Shapeless recipe:_
 
 See also: [loot table]() and [world generation]() relating to the Husk.
 
+
+### Quartz
+
+_Shapeless recipe:_
+
+![To craft 4 quartz, place 1 quartz block shapelessly](https://i.gyazo.com/61b4fc83c205b511d0c86347f1c62e31.png)
+
 ### Red Sand
 
 _Shapeless recipe:_
