@@ -4,11 +4,11 @@ This is a hopefully comprehensive guide to world generation changes for Season 7
 
 ## Entity Spawning
 
-Husks now spawn in badlands biomes.
+* Husks now spawn in badlands biomes.
 
 ## New Structures
 
-Husk dungeons now spawn in desert and badlands biomes, with a greater number of them spawning below `y = 0`.
+* Husk dungeons now spawn in desert and badlands biomes, with a greater number of them spawning below `y = 0`.
 
 # The End
 
@@ -16,4 +16,6 @@ Husk dungeons now spawn in desert and badlands biomes, with a greater number of 
 
 ### Enderius Fields
 
-###  
+### Petrified Forest
+
+### Weeping (?)
