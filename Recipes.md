@@ -17,15 +17,15 @@ _Shapeless recipe:_
 
 **Note:** The ice may be replaced with a water bucket. The sand may be replaced with red sand. The dirt may be replaced with any of: rooted dirt, grass block, or podzol.
 
-### Sand
+### Gravel
 
 _Shapeless recipe:_
 
-![To craft 4 sand, place 8 stone-type blocks with 1 gunpowder shapelessly](https://i.gyazo.com/e2222a959da5d9f63557b0b5c8754447.png)
+![To craft 4 gravel, place 8 stone-type blocks with 1 gunpowder shapelessly](https://i.gyazo.com/e2222a959da5d9f63557b0b5c8754447.png)
 
 **Note:** Cobblestone may also be replaced with any of: stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
-### Gravel
+### Sand
 
 _Shapeless recipe:_
 
