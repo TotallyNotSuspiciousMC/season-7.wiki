@@ -25,15 +25,6 @@ _Shapeless recipe:_
 
 **Note:** Cobblestone may also be replaced with any of: stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
-### Sand
-
-_Shapeless recipe:_
-
-![To craft 8 sand, place 8 gravel with 1 gunpowder shapelessly](https://i.gyazo.com/affa42cf41fda08557be3cb2d14a50c4.png)
-
-See also: [loot table](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables) and [world generation]() relating to the Husk.
-
-
 ### Quartz
 
 _Shapeless recipe:_
@@ -47,6 +38,15 @@ _Shapeless recipe:_
 ![To craft 1 red sand, place 1 sand with 1 iron nugget shapelessly](https://i.gyazo.com/cbde3d5b15d0dcf7f57a7f8b87afa335.png)
 
 See also: [loot table](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables) and [world generation]() relating to the Husk.
+
+### Sand
+
+_Shapeless recipe:_
+
+![To craft 8 sand, place 8 gravel with 1 gunpowder shapelessly](https://i.gyazo.com/affa42cf41fda08557be3cb2d14a50c4.png)
+
+See also: [loot table](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables) and [world generation]() relating to the Husk.
+
 
 ### Sponge
 
