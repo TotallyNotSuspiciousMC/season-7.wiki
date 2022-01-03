@@ -12,10 +12,23 @@ This is a hopefully comprehensive guide to world generation changes for Season 7
 
 # The End
 
+## Structures
+
+### End city
+
+### Altar
+
 ## Biomes
+
+### End Barrens
+
+### End Highlands
+
+### Ender Grove
 
 ### Enderius Fields
 
 ### Petrified Forest
 
-### Weeping (?)
+### Weeping Deltas
+
