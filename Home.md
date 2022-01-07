@@ -4,3 +4,4 @@ Here you can find information relating to changes to recipes, loot tables, advan
 * [Loot Tables](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables)
 * [Advancements](https://github.com/TheDeathlyCow/tns7/wiki/Advancements)
 * [World Generation](https://github.com/TheDeathlyCow/tns7/wiki/World-Generation)
+* [Vanilla Tweaks datapack list](https://github.com/TheDeathlyCow/tns7/wiki/Vanilla-Tweaks)
