@@ -1,6 +1,16 @@
+# General Datapacks 
+
+We have the following data packs from Vanilla Tweaks:
+
+* Anti Enderman Grief
+* Armor Statues
+* Player Head Drops
+* Silence Mobs
+* Wandering Trades (mini blocks in the Wandering Trader)
+
 # Recipes
 
-We are using the following recipe changes from Vanilla Tweaks:
+We are also using the following recipe changes from Vanilla Tweaks:
 
 ### Quality of Life
 * Back to Blocks
