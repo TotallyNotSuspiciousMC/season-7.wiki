@@ -1,4 +1,4 @@
-This is a hopefully comprehensive guide to world generation changes for Season 7 of TNS.
+This is a hopefully comprehensive guide to world generation changes for **Season 7 of TNS**.
 
 # Overworld
 
