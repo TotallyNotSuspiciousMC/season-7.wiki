@@ -18,13 +18,19 @@ In The End, the 5 noise parameters have slightly different meanings. Temperature
 
 ### End Barrens
 
+In the End Barrens, you will find very little, aside from the occasional patches of dead plants. Endermen spawn here, but not much else is to be found in this wasteland.
+
 ![Screenshot End Barrens](https://cdn.discordapp.com/attachments/840230182023331890/932186157435985980/2022-01-07_01.38.58.png)
 
 ### End Highlands
 
+The End Highlands are filled with Chorus, and are also the home of the elusive End Cities. Be careful, and good luck on your hunt for Elytra!
+
 ![Screenshot End Highlands](https://cdn.discordapp.com/attachments/840230182023331890/932186134329561168/2022-01-07_01.36.04.png)
 
 ### Ender Grove
+
+A place of rest and rest, the Ender Grove provides sanctuary to all those weary travelers in need. It is said that the trees create a healing mist that can treat any wound. However, this biome is quite rare only a lucky few have ever seen it.
 
 ![Screenshot Ender Grove](https://cdn.discordapp.com/attachments/840230182023331890/932186185583964230/2022-01-07_01.20.19.png)
 
