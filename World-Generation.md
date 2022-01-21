@@ -14,6 +14,8 @@ This is a hopefully comprehensive guide to world generation changes for Season 7
 
 ## Biomes
 
+The End now features several new biomes, detailed below, that generate naturally within the world. The islands are still shaped the same as always, however now they are now decorated with 4 new biomes (and 2 old ones). The biomes generate using the multinoise settings, similar to the Overworld and The Nether. However, the centre island was pre-generated prior to the opening of The End and still has the standard `the_end` biome in it. If you use this datapack in a fresh single player world, you will get some random biomes in the centre island. 
+
 In The End, the 5 noise parameters have slightly different meanings. Temperature, humidity, and weirdness still have the same meanings as they do in the Overworld. However, "continentalness" is now "creepiness" and "erosion" is now "magical potential".
 
 ### End Barrens
