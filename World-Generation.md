@@ -18,6 +18,8 @@ In The End, the 5 noise parameters have slightly different meanings. Temperature
 
 ### End Barrens
 
+[](https://cdn.discordapp.com/attachments/840230182023331890/932186157435985980/2022-01-07_01.38.58.png)
+
 ### End Highlands
 
 ### Ender Grove
