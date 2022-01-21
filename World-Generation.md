@@ -26,6 +26,8 @@ In The End, the 5 noise parameters have slightly different meanings. Temperature
 
 ### Ender Grove
 
+![Ender Grove Screenshot](https://cdn.discordapp.com/attachments/840230182023331890/932186185583964230/2022-01-07_01.20.19.png)
+
 ### Enderius Fields
 
 ### Petrified Forest
