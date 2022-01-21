@@ -38,13 +38,19 @@ A place of rest and rest, the Ender Grove provides sanctuary to all those weary 
 
 ### Enderius Fields
 
+The Enderius Fields are the home of the Endermite, who are able to survive in the pools that their primary predator, the Endermen, dare not touch. In the fields you will also find pools of a magical, purple liquid called Enderius that Sculk Sensors thrive in. However, be careful, Enderius is toxic and the Sculk Sensors are known to attempt to defend themselves from predators. 
+
 ![Screenshot Enderius Fields](https://cdn.discordapp.com/attachments/840230182023331890/932186169830158346/2022-01-07_01.34.29.png)
 
 ### Petrified Forest
 
+This desolate forest may have once been home to life, but it has long since burned away leaving only the ashen remains of petrified trees. Iron is also common in the ground underneath the forest bed, where it forms much more dense deposits than what are typically found in the Overworld.
+
 ![Screenshot Petrified Forest](https://cdn.discordapp.com/attachments/840230182023331890/932186148892192778/2022-01-07_01.36.25.png)
 
 ### Weeping Deltas
+
+This magical biome is the source of all sadness in the world. The pillars of Crying Obsidian are able to pull Ghasts from The Nether, and their tears mix with the ancient basalt to form crystals of amethyst on the ground.
 
 ![Screenshot Weeping Deltas](https://cdn.discordapp.com/attachments/840230182023331890/932186180911501332/2022-01-07_01.33.46.png)
 
