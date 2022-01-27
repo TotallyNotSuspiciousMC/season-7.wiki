@@ -18,6 +18,8 @@ The Ender Dragon fight has received some changes, mainly in appearance. The Ende
 
 ![The Dragon's Nest](https://media.discordapp.net/attachments/716142695852146690/936105844750299146/2022-01-26_20.50.15.png?width=1920&height=810)
 
+* Note: These changes are not present in the datapack including in the source of this repository.
+
 ## Outer-Island Biomes
 
 The End now features several new biomes, detailed below, that generate naturally within the world. The islands are still shaped the same as always, however now they are now decorated with 4 new biomes (and 2 old ones). The biomes generate using the multinoise settings, similar to the Overworld and The Nether. However, the centre island was pre-generated prior to the opening of The End and still has the standard `the_end` biome in it. If you use this datapack in a fresh single player world, you will get some random biomes in the centre island. 
