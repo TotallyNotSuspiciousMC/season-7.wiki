@@ -40,7 +40,7 @@ The End Highlands are filled with Chorus, and are also the home of the elusive E
 
 ### Ender Grove
 
-A place of rest and rest, the Ender Grove provides sanctuary to all those weary travelers in need. It is said that the trees create a healing mist that can treat any wound. However, this biome is quite rare only a lucky few have ever seen it.
+A place of rest, the Ender Grove provides sanctuary to all those weary travelers in need. It is said that the trees create a healing mist that can treat any wound. However, this biome is quite rare only a lucky few have ever seen it.
 
 ![Screenshot Ender Grove](https://cdn.discordapp.com/attachments/840230182023331890/932186185583964230/2022-01-07_01.20.19.png)
 
