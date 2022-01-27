@@ -16,7 +16,7 @@ This is a hopefully comprehensive guide to world generation changes for **Season
 
 The Ender Dragon fight has received some changes, mainly in appearance. The Ender Dragon's maximum health has been substantially increased, and the island has undergone some major changes (mainly to make it look prettier, but also to make the fight harder). All of the end crystals are now encased in stained glass, and so players must climb the pillars to destroy them. The ground is also much more shattered, making movement around the island more difficult. 
 
-![](https://cdn.discordapp.com/attachments/716142695852146690/936105844750299146/2022-01-26_20.50.15.png)
+![The Dragon's Nest](https://cdn.discordapp.com/attachments/716142695852146690/936105844750299146/2022-01-26_20.50.15.png)
 
 ## Outer-Island Biomes
 
