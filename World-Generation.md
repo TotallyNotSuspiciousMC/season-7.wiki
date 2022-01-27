@@ -34,7 +34,7 @@ In the End Barrens, you will find very little, aside from the occasional patches
 
 ### End Highlands
 
-The End Highlands are filled with Chorus, and are also the home of the elusive End Cities. Be careful, and good luck on your hunt for Elytra!
+The End Highlands are filled with Chorus, and are also the home of the elusive End Cities. Be careful, and good luck on your hunt for Elytra! If you want some help in that journey, go to `2595 55 -2940` in The End for a free armoured Elytra! 
 
 ![Screenshot End Highlands](https://cdn.discordapp.com/attachments/840230182023331890/932186134329561168/2022-01-07_01.36.04.png)
 
@@ -58,7 +58,6 @@ This desolate forest may have once been home to life, but it has long since burn
 
 ### Weeping Deltas
 
-This magical biome is the source of all sadness in the world. The pillars of Crying Obsidian are able to pull Ghasts from The Nether, and their tears mix with the ancient basalt to form crystals of amethyst on the ground.
+This magical biome is the source of all sadness in the world. The pillars of Crying Obsidian are able to pull Ghasts from The Nether, and their tears mix with the ancient basalt to form crystals of amethyst on the ground. 
 
 ![Screenshot Weeping Deltas](https://cdn.discordapp.com/attachments/840230182023331890/932186180911501332/2022-01-07_01.33.46.png)
-
