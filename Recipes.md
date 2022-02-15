@@ -38,7 +38,7 @@ _Shapeless recipe:_
 
 _Shaped recipe:_
 
-![To craft 4 red nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern]()
+![To craft 4 red nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern](https://i.gyazo.com/f347f021001d010e366f74fca6622b22.png)
 
 ### Red Sand
 
@@ -55,7 +55,6 @@ _Shapeless recipe:_
 ![To craft 8 sand, place 8 gravel with 1 gunpowder shapelessly](https://i.gyazo.com/affa42cf41fda08557be3cb2d14a50c4.png)
 
 See also: [loot table](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables) and [world generation]() relating to the Husk.
-
 
 ### Sponge
 
