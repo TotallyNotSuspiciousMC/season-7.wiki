@@ -26,7 +26,7 @@ _Shapeless recipe:_
 
 _Shaped recipe:_
 
-![To craft 4 nether bricks, place 4 nether bricks in a 2x2 pattern](https://i.gyazo.com/55936ae1147258c4c1ce5bd620c03e19.png)
+![To craft 4 nether bricks, place 4 nether bricks in a 2x2 pattern](https://i.gyazo.com/dd1ae96221cec451ec0a9ec5c61621c7.png)
 
 ### Quartz
 
