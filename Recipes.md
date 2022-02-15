@@ -38,7 +38,7 @@ _Shapeless recipe:_
 
 _Shaped recipe:_
 
-![To craft 4 red nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern](https://i.gyazo.com/f347f021001d010e366f74fca6622b22.png)
+![To craft 4 red nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern](https://i.gyazo.com/00d0dcd458a0f078f6550b11b39383e8.png)
 
 ### Red Sand
 
