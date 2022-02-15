@@ -22,11 +22,19 @@ _Shapeless recipe:_
 
 **Note:** Cobblestone may also be replaced with any of: stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
+### Nether Bricks
+
 ### Quartz
 
 _Shapeless recipe:_
 
 ![To craft 4 quartz, place 1 quartz block shapelessly](https://i.gyazo.com/61b4fc83c205b511d0c86347f1c62e31.png)
+
+### Red Nether Bricks
+
+_Shaped recipe:_
+
+![To craft 4 nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern](https://i.gyazo.com/55936ae1147258c4c1ce5bd620c03e19.png)
 
 ### Red Sand
 
