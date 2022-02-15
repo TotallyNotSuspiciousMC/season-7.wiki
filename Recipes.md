@@ -24,6 +24,8 @@ _Shapeless recipe:_
 
 ### Nether Bricks
 
+![To craft 4 nether bricks, place 4 nether bricks in a 2x2 pattern](https://i.gyazo.com/55936ae1147258c4c1ce5bd620c03e19.png)
+
 ### Quartz
 
 _Shapeless recipe:_
@@ -34,7 +36,7 @@ _Shapeless recipe:_
 
 _Shaped recipe:_
 
-![To craft 4 nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern](https://i.gyazo.com/55936ae1147258c4c1ce5bd620c03e19.png)
+![To craft 4 red nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern]()
 
 ### Red Sand
 
