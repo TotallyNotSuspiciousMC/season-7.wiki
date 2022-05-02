@@ -26,12 +26,6 @@ The End now features several new biomes, detailed below, that generate naturally
 
 In The End, the 5 noise parameters have slightly different meanings. Temperature, humidity, and weirdness still have the same meanings as they do in the Overworld. However, "continentalness" is now "creepiness" and "erosion" is now "magical potential".
 
-### End Barrens
-
-In the End Barrens, you will find very little, aside from the occasional patches of dead plants. Endermen spawn here, but not much else is to be found in this wasteland. The End Barrens are a carry-over from vanilla, and now generate patches of dead coral, in addition to their generation pattern being changed. 
-
-![Screenshot End Barrens](https://cdn.discordapp.com/attachments/840230182023331890/932186157435985980/2022-01-07_01.38.58.png)
-
 ### End Highlands
 
 The End Highlands are filled with Chorus, and are also the home of the elusive End Cities. Be careful, and good luck on your hunt for Elytra! If you want some help in that journey, go to 2595 55 -2940 in The End for a free armoured Elytra! (only available to the first person who gets there) The End Highlands are a carry-over from vanilla, and aside from their generation pattern are unmodified.  
