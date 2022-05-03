@@ -62,7 +62,7 @@ This magical biome is the source of all sadness in the world. The pillars of Cry
 
 A few unlucky Ghasts are some imprisoned by the Endermen here. It is unknown what the Endermen want with them, but perhaps it would be best to let them go...
 
-![](https://media.discordapp.net/attachments/716142696347205632/970992593884295278/2022-05-03_00.17.33.png?width=1920&height=810)
+![Screenshot Structure Ghast Prison](https://media.discordapp.net/attachments/716142696347205632/970992593884295278/2022-05-03_00.17.33.png?width=1920&height=810)
 
 ## Nullscape Biomes
 
