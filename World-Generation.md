@@ -40,25 +40,25 @@ The End Highlands are filled with Chorus, and are also the home of the elusive E
 
 A place of rest, the Ender Grove provides sanctuary to all those weary travelers in need. It is said that the trees create a healing mist that can treat any wound. However, this biome is quite rare only a lucky few have ever seen it.
 
-![Screenshot Ender Grove](https://cdn.discordapp.com/attachments/716142696347205632/970984768701349949/2022-05-02_23.34.36.png)
+![Screenshot Ender Grove](https://media.discordapp.net/attachments/716142696347205632/970984768701349949/2022-05-02_23.34.36.png)
 
 ### Enderius Fields
 
 The Enderius Fields are the home of the Endermite, who are able to survive in the pools that their primary predator, the Endermen, dare not touch. In the fields you will also find pools of a magical, purple liquid called Enderius that Sculk Sensors thrive in. However, be careful, Enderius is toxic and the Sculk Sensors are known to attempt to defend themselves from predators. 
 
-![Screenshot Enderius Fields](https://cdn.discordapp.com/attachments/716142696347205632/970984770307751956/2022-05-02_23.32.56.png)
+![Screenshot Enderius Fields](https://media.discordapp.net/attachments/716142696347205632/970984770307751956/2022-05-02_23.32.56.png)
 
 ### Petrified Forest
 
 This desolate forest may have once been home to life, but it has long since burned away leaving only the ashen remains of petrified trees. Iron is also common in the ground underneath the forest bed, where it forms much more dense deposits than what are typically found in the Overworld.
 
-![Screenshot Petrified Forest](https://cdn.discordapp.com/attachments/716142696347205632/970984767937998878/2022-05-02_23.36.04.png)
+![Screenshot Petrified Forest](https://media.discordapp.net/attachments/716142696347205632/970984767937998878/2022-05-02_23.36.04.png)
 
 ### Weeping Deltas
 
 This magical biome is the source of all sadness in the world. The pillars of Crying Obsidian are able to pull Ghasts from The Nether, imprisoning them in this empty void for the rest of time. Their tears mix with the ancient basalt to form crystals of amethyst on the ground. 
 
-![Screenshot Weeping Deltas](https://cdn.discordapp.com/attachments/716142696347205632/970984769573781544/2022-05-02_23.33.35.png)
+![Screenshot Weeping Deltas](https://media.discordapp.net/attachments/716142696347205632/970984769573781544/2022-05-02_23.33.35.png)
 
 ## Nullscape Biomes
 
@@ -66,12 +66,12 @@ The following biomes were added or modified by Nullscape. Information about them
 
 ### Shadowlands
 
-![Screenshot Shadow Lands](https://cdn.discordapp.com/attachments/716142696347205632/970984766344167474/2022-05-02_23.38.34.png)
+![Screenshot Shadow Lands](https://media.discordapp.net/attachments/716142696347205632/970984766344167474/2022-05-02_23.38.34.png)
 
 ### Crystal Peaks
 
-![Screenshot Crystal Peaks](https://cdn.discordapp.com/attachments/716142696347205632/970984767162028162/2022-05-02_23.37.14.png)
+![Screenshot Crystal Peaks](https://media.discordapp.net/attachments/716142696347205632/970984767162028162/2022-05-02_23.37.14.png)
 
 ### End Midlands 
 
-![Screenshot End Midlands](https://cdn.discordapp.com/attachments/716142696347205632/970984765387853824/2022-05-02_23.40.19.png) 
+![Screenshot End Midlands](https://media.discordapp.net/attachments/716142696347205632/970984765387853824/2022-05-02_23.40.19.png) 
