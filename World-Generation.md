@@ -78,6 +78,6 @@ These lofty peaks are home to living bridges of amethyst. While they may not app
 
 ### End Midlands 
 
-A dark barren wasteland, not much is to be found here. Unless you're a fan of blackstone, I guess.
+A dark barren wasteland, typically forming the foot hills of the Crystal Peaks. Not much is to be found here, unless you're a fan of blackstone, I suppose.
 
 ![Screenshot End Midlands](https://media.discordapp.net/attachments/716142696347205632/970984765387853824/2022-05-02_23.40.19.png?width=1920&height=810) 
