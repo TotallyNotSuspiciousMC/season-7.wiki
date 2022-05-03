@@ -48,9 +48,9 @@ The Enderius Fields are the home of the Endermite, who are able to survive in th
 
 ![Screenshot Enderius Fields](https://media.discordapp.net/attachments/716142696347205632/970984770307751956/2022-05-02_23.32.56.png?width=1920&height=810)
 
-### Petrified Forest
+### Charred Forest
 
-This desolate forest may have once been home to life, but it has long since burned away leaving only the ashen remains of petrified trees. Iron is also common in the ground underneath the forest bed, where it forms much more dense deposits than what are typically found in the Overworld.
+This desolate forest may have once been thriving with life, but now all that remained are the charred remains of the trees that once grew here. The magma flows found in the biome make excellent nests for the Magma Cubes that live here. And be sure to bring a mask with you, as the air is thick with falling ash. 
 
 ![Screenshot Petrified Forest](https://media.discordapp.net/attachments/716142696347205632/970984767937998878/2022-05-02_23.36.04.png?width=1920&height=810)
 
