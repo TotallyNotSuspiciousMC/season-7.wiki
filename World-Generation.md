@@ -48,9 +48,9 @@ The Enderius Fields are the home of the Endermite, who are able to survive in th
 
 ![Screenshot Enderius Fields](https://media.discordapp.net/attachments/716142696347205632/970984770307751956/2022-05-02_23.32.56.png?width=1920&height=810)
 
-### Charred Forest
+### Petrified Forest
 
-This desolate forest may have once been thriving with life, but now all that remained are the charred remains of the trees that once grew here. The magma flows found in the biome make excellent nests for the Magma Cubes that live here. And be sure to bring a mask with you, as the air is thick with falling ash. 
+Scorched by Dragon Fire, this desolate forest may have once been thriving with life. Now all that remains are the charred shadows of trees long destroyed. The magma scars found in the biome make excellent nests for the Magma Cubes who call this place home. And be sure to bring a mask with you, as the air is thick with falling ash. 
 
 ![Screenshot Petrified Forest](https://media.discordapp.net/attachments/716142696347205632/970984767937998878/2022-05-02_23.36.04.png?width=1920&height=810)
 
@@ -66,12 +66,18 @@ The following biomes were added or modified by Nullscape. Information about them
 
 ### Shadowlands
 
+The home of the Phantom, this eery place is not very welcoming to outsiders. 
+
 ![Screenshot Shadow Lands](https://media.discordapp.net/attachments/716142696347205632/970984766344167474/2022-05-02_23.38.34.png?width=1920&height=810)
 
 ### Crystal Peaks
 
+These lofty peaks are home to living bridges of amethyst. While they may not appear to be a living thing, similar to coral here on Earth, these bioluminescent bridges are very much alive and can feel every swing of your pickaxe digging into them. 
+
 ![Screenshot Crystal Peaks](https://media.discordapp.net/attachments/716142696347205632/970984767162028162/2022-05-02_23.37.14.png?width=1920&height=810)
 
 ### End Midlands 
+
+A dark barren wasteland, not much is to be found here. Unless you're a fan of blackstone, I guess.
 
 ![Screenshot End Midlands](https://media.discordapp.net/attachments/716142696347205632/970984765387853824/2022-05-02_23.40.19.png?width=1920&height=810) 
