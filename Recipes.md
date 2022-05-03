@@ -1,3 +1,6 @@
+## Temporary Changes to Ender Eye recipes
+
+Before the end event begins, the Eye of Ender will be uncraftable and all recipes that require the item will instead use ender pearls. This is **temporary**, and an announcement will be posted when this reverts back to vanilla. 
 
 ## Custom Recipes
 The following recipes were created exclusively for TNS.
@@ -22,23 +25,19 @@ _Shapeless recipe:_
 
 **Note:** Cobblestone may also be replaced with any of: stone, granite, andesite, diorite, cobbled deepslate, tuff, or blackstone.
 
-### Nether Bricks
+### Obsidian
 
-_Shaped recipe:_
+_Shapeless recipe:_
 
-![To craft 4 nether bricks, place 4 nether bricks in a 2x2 pattern](https://i.gyazo.com/dd1ae96221cec451ec0a9ec5c61621c7.png)
+![To craft 1 obsidian, combine 1 crying obsidian with 1 flower shapelessly](https://i.gyazo.com/44a2f1e1defbd8a93da6bd5f9b6302d7.png)
+
+**Note:** The Sunflower can be replaced with any flower.
 
 ### Quartz
 
 _Shapeless recipe:_
 
 ![To craft 4 quartz, place 1 quartz block shapelessly](https://i.gyazo.com/61b4fc83c205b511d0c86347f1c62e31.png)
-
-### Red Nether Bricks
-
-_Shaped recipe:_
-
-![To craft 4 red nether bricks, place 2 nether bricks and 2 nether wart in a 2x2 checkerboard pattern](https://i.gyazo.com/00d0dcd458a0f078f6550b11b39383e8.png)
 
 ### Red Sand
 
@@ -56,6 +55,7 @@ _Shapeless recipe:_
 
 See also: [loot table](https://github.com/TheDeathlyCow/tns7/wiki/Loot-Tables) and [world generation]() relating to the Husk.
 
+
 ### Sponge
 
 _Shaped recipe:_
@@ -63,28 +63,3 @@ _Shaped recipe:_
 ![To craft 2 wet sponge, place four wool in each corner, 1 pufferfish in the centre, and 2 nautilus shells to left and right of the pufferfish](https://i.gyazo.com/9bb42e1728f4bcd04246f8476430d412.png)
 
 **Note:** The yellow wool may be replaced with wool of any colour.
-
-## Vanilla Tweaks Recipes
-
-We are also using the following recipes from vanilla tweaks.
-
-### Quality of Life
-* Back to Blocks
-* Double Slabs
-* Rotten Flesh to Leather
-* Universal Dyeing
-* Straight to Shapeless
-
-### More Blocks
-* More Trapdoors
-* More Bark
-* More Stairs
-* More Bricks
-
-### Craftables
-* Craftable Coral Blocks 2x2
-
-### Unpackables
-* Unpackable Wool
-* Unpackable Ice
-* Unpackable Nether Wart
