@@ -60,6 +60,10 @@ This magical biome is the source of all sadness in the world. The pillars of Cry
 
 ![Screenshot Weeping Deltas](https://media.discordapp.net/attachments/716142696347205632/970984769573781544/2022-05-02_23.33.35.png?width=1920&height=810)
 
+A few unlucky Ghasts are some imprisoned by the Endermen here. It is unknown what the Endermen want with them, but perhaps it would be best to let them go...
+
+![](https://media.discordapp.net/attachments/716142696347205632/970992593884295278/2022-05-03_00.17.33.png?width=1920&height=810)
+
 ## Nullscape Biomes
 
 The following biomes were added or modified by Nullscape. Information about them is included here for your convencience. 
