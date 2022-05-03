@@ -34,7 +34,7 @@ As of 1.18.2, the server will be using Nullscape for custom end terrain shape ge
 
 The End Highlands are filled with Chorus, and are also the home of the elusive End Cities. There are a couple of new features added to this biome by Nullscape, but it is otherwise unmodified. Be careful, and good luck on your hunt for Elytra!
 
-![Screenshot End Highlands](https://cdn.discordapp.com/attachments/716142696347205632/970984764309897236/2022-05-02_23.43.46.png)
+![Screenshot End Highlands](https://media.discordapp.net/attachments/716142696347205632/970984764309897236/2022-05-02_23.43.46.png)
 
 ### Ender Grove
 
