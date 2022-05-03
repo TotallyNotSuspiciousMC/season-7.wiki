@@ -50,7 +50,7 @@ The Enderius Fields are the home of the Endermite, who are able to survive in th
 
 ### Petrified Forest
 
-Scorched by Dragon Fire, this desolate forest may have once been thriving with life. Now all that remains are the charred shadows of trees long destroyed. The magma scars found in the biome make excellent nests for the Magma Cubes who call this place home. And be sure to bring a mask with you, as the air is thick with falling ash. 
+Scorched by Dragon Fire, this desolate forest may have once been thriving with life. Now all that is left are the charred remains of the trees that once grew here. The magma scars found in the biome make excellent nests for the Magma Cubes who call this place home. And be sure to bring a mask with you, as the air is thick with falling ash. 
 
 ![Screenshot Petrified Forest](https://media.discordapp.net/attachments/716142696347205632/970984767937998878/2022-05-02_23.36.04.png?width=1920&height=810)
 
