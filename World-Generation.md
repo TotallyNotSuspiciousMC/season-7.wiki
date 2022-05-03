@@ -1,5 +1,7 @@
 This is a hopefully comprehensive guide to world generation changes for **Season 7 of TNS**.
 
+![ss](https://cdn.discordapp.com/attachments/400048315879915521/970616322717270026/2022-04-23_18.23.12.png)
+
 # Overworld
 
 ## Entity Spawning
