@@ -29,7 +29,7 @@ _Shapeless recipe:_
 
 _Shapeless recipe:_
 
-![To craft 1 obsidian, combine 1 crying obsidian with 1 flower shapelessly](https://i.gyazo.com/44a2f1e1defbd8a93da6bd5f9b6302d7.png)
+![To craft 1 obsidian, combine 1 crying obsidian with 1 flower shapelessly](https://i.gyazo.com/5e364c747b856b3d8a43721f351ea467.png)
 
 **Note:** The Sunflower can be replaced with any flower.
 
