@@ -1,7 +1,3 @@
-## Temporary Changes to Ender Eye recipes
-
-Before the end event begins, the Eye of Ender will be uncraftable and all recipes that require the item will instead use ender pearls. This is **temporary**, and an announcement will be posted when this reverts back to vanilla. 
-
 ## Custom Recipes
 The following recipes were created exclusively for TNS.
 
